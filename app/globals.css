@@ -1,7 +1,3 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 :root {
   /* trying various background colors and images and gradients */
   /* --background-image: linear-gradient(-90deg, #2E3192 , #1BFFFF); */
